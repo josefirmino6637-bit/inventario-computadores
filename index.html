@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventário de Computadores — Suporte de TI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>🖥️ Inventário de Computadores</h1>
+    <p>Controle de equipamentos de TI: patrimônio, usuário, setor, status e garantia.</p>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="titulo-resumo">
+      <h2 id="titulo-resumo">Resumo</h2>
+      <div class="dashboard">
+        <div class="card-numero"><strong id="total-equipamentos">0</strong><span>Total de equipamentos</span></div>
+        <div class="card-numero"><strong id="total-em-uso">0</strong><span>Em uso</span></div>
+        <div class="card-numero"><strong id="total-disponiveis">0</strong><span>Disponíveis</span></div>
+        <div class="card-numero alerta-numero"><strong id="total-manutencao">0</strong><span>Em manutenção</span></div>
+      </div>
+      <div id="alerta-garantia" class="alerta-garantia" hidden></div>
+    </section>
+
+    <section class="cartao" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Cadastrar equipamento</h2>
+      <form id="form-equipamento">
+        <div class="grade">
+          <div>
+            <label for="tipo">Tipo</label>
+            <select id="tipo" required>
+              <option value="Desktop">Desktop</option>
+              <option value="Notebook">Notebook</option>
+              <option value="Monitor">Monitor</option>
+              <option value="Impressora">Impressora</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+          <div>
+            <label for="modelo">Marca / modelo</label>
+            <input id="modelo" type="text" placeholder="Ex.: Dell OptiPlex 3080" required>
+          </div>
+          <div>
+            <label for="patrimonio">Patrimônio</label>
+            <input id="patrimonio" type="text" placeholder="Ex.: PAT-001" required>
+          </div>
+          <div>
+            <label for="serie">Número de série (opcional)</label>
+            <input id="serie" type="text" placeholder="Ex.: ABC123456">
+          </div>
+          <div>
+            <label for="usuario">Usuário responsável</label>
+            <input id="usuario" type="text" placeholder="Ex.: Maria Silva">
+          </div>
+          <div>
+            <label for="setor">Setor</label>
+            <input id="setor" type="text" placeholder="Ex.: Financeiro" required>
+          </div>
+          <div>
+            <label for="status">Status</label>
+            <select id="status" required>
+              <option value="Em uso">Em uso</option>
+              <option value="Disponível">Disponível</option>
+              <option value="Manutenção">Manutenção</option>
+              <option value="Emprestado">Emprestado</option>
+            </select>
+          </div>
+          <div>
+            <label for="garantia">Garantia até (opcional)</label>
+            <input id="garantia" type="date">
+          </div>
+        </div>
+        <div class="acoes-formulario">
+          <button type="submit" id="botao-salvar">Cadastrar equipamento</button>
+          <button type="button" id="botao-cancelar-edicao" class="botao-secundario" hidden>Cancelar edição</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="cartao" aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">Equipamentos</h2>
+      <div class="filtros">
+        <div>
+          <label for="busca">Buscar</label>
+          <input id="busca" type="search" placeholder="Patrimônio, modelo, usuário...">
+        </div>
+        <div>
+          <label for="filtro-status">Status</label>
+          <select id="filtro-status">
+            <option value="">Todos</option>
+            <option value="Em uso">Em uso</option>
+            <option value="Disponível">Disponível</option>
+            <option value="Manutenção">Manutenção</option>
+            <option value="Emprestado">Emprestado</option>
+          </select>
+        </div>
+        <div>
+          <label for="filtro-setor">Setor</label>
+          <select id="filtro-setor">
+            <option value="">Todos</option>
+          </select>
+        </div>
+      </div>
+      <p id="contador" class="contador"></p>
+      <div id="lista-equipamentos" class="lista"></div>
+      <div class="acoes-lista">
+        <button type="button" id="botao-exportar">📥 Exportar planilha (CSV)</button>
+        <button type="button" id="botao-restaurar" class="botao-secundario">Restaurar dados de exemplo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto de estudo de suporte de TI — dados fictícios, guardados no navegador (localStorage).</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

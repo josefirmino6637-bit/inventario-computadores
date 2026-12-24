@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #eef4fb; color: #1f2d3d; }
+.topo { background: #0b4f8a; color: #fff; padding: 24px 16px; text-align: center; }
+.topo h1 { margin: 0 0 6px; font-size: 1.6rem; }
+.topo p { margin: 0; opacity: .92; }
+.container { max-width: 980px; margin: 0 auto; padding: 16px; display: grid; gap: 18px; }
+h2 { margin: 0 0 12px; color: #0b4f8a; }
+.dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.card-numero { background: #fff; border-radius: 12px; padding: 16px; text-align: center; box-shadow: 0 2px 8px rgba(11,79,138,.12); border-top: 4px solid #0b4f8a; }
+.card-numero strong { display: block; font-size: 2rem; color: #0b4f8a; }
+.card-numero span { font-size: .9rem; color: #4a5a6a; }
+.alerta-numero { border-top-color: #c0392b; }
+.alerta-numero strong { color: #c0392b; }
+.alerta-garantia { margin-top: 12px; background: #fff3e0; border: 1px solid #e67e22; color: #7a3c00; border-radius: 10px; padding: 12px 14px; }
+.cartao { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 2px 8px rgba(11,79,138,.12); }
+.grade, .filtros { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+label { display: block; font-weight: bold; margin-bottom: 5px; font-size: .92rem; }
+input, select { width: 100%; padding: 10px; border: 1px solid #b9c9da; border-radius: 8px; font-size: 1rem; background: #fff; }
+input:focus, select:focus, button:focus { outline: 3px solid #9ec9ee; outline-offset: 1px; }
+button { background: #0b4f8a; color: #fff; border: 0; border-radius: 8px; padding: 11px 16px; font-size: 1rem; font-weight: bold; cursor: pointer; }
+button:hover { background: #093f6e; }
+.botao-secundario { background: #e3edf7; color: #0b4f8a; }
+.botao-secundario:hover { background: #cfe0f1; }
+.acoes-formulario, .acoes-lista { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.contador { color: #4a5a6a; margin: 12px 0 8px; }
+.lista { display: grid; gap: 12px; }
+.equipamento { border: 1px solid #d5e2ef; border-left: 5px solid #0b4f8a; border-radius: 10px; padding: 14px; background: #fbfdff; }
+.equipamento.garantia-alerta { border-left-color: #e67e22; background: #fffaf2; }
+.equipamento h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.detalhes { margin: 0; color: #3c4c5e; line-height: 1.55; font-size: .95rem; }
+.selo { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: .82rem; font-weight: bold; background: #dcecf9; color: #0b4f8a; }
+.selo-manutencao { background: #fde3e0; color: #922b21; }
+.selo-disponivel { background: #e2f2e4; color: #1e6b2e; }
+.selo-emprestado { background: #fff0d6; color: #8a5a00; }
+.selo-garantia { background: #fdebd0; color: #7a3c00; }
+.acoes-equipamento { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.acoes-equipamento button { padding: 8px 12px; font-size: .92rem; }
+.botao-excluir { background: #c0392b; }
+.botao-excluir:hover { background: #96281b; }
+.vazio { text-align: center; color: #4a5a6a; padding: 22px 10px; }
+.rodape { text-align: center; color: #4a5a6a; padding: 18px 12px 28px; font-size: .9rem; }
+@media (max-width: 560px) {
+  .acoes-formulario button, .acoes-lista button { width: 100%; }
+}
