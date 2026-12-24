@@ -1,5 +1,7 @@
 # Inventário de Computadores — Suporte de TI
 
+![Tela do projeto](docs/screenshot.svg)
+
 Sistema web de inventário de equipamentos de TI, feito como projeto de estudo e portfólio de suporte técnico. Ele controla cada computador da empresa: patrimônio, usuário responsável, setor, status e garantia — do jeito que uma equipe de suporte organiza o parque de máquinas.
 
 **Demonstração:** https://josefirmino6637-bit.github.io/inventario-computadores/
